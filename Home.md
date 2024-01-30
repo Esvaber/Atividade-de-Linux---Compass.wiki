@@ -20,6 +20,21 @@ Dentro das opções de criação, iremos definir as seguintes opções:
 * Tipo de par de chaves: **RSA**
 * Formato de arquivo de chave privada: **.pem**
 
+Após clicar em _Criar par de chaves_, é necessário salvar o arquivo gerado para futuro acesso.
+
+### Criar instância
+> Criar 1 instância EC2 com o sistema operacional Amazon Linux 2 (Família t3.small, 16 GB SSD)
+
+Acessando o painel AWS, seguimos as seguintes etapas:
+1. Acesso ao serviço _EC2_
+2. Dentro de _Isntâncias_, selecionar a opção _Instâncias_
+3. Clicar no botão _Executar Instâncias_
+
+Abaixo segue as opções selecionadas para a instância a ser criada:
+*  
+
+## Requisitos AWS
+
 
 
 
