@@ -21,6 +21,7 @@ Dentro das opções de criação, iremos definir as seguintes opções:
 * Formato de arquivo de chave privada: **.pem**
 
 Após clicar em _Criar par de chaves_, é necessário salvar o arquivo gerado para futuro acesso.
+***
 
 ### Criar instância
 > Criar 1 instância EC2 com o sistema operacional Amazon Linux 2 (Família t3.small, 16 GB SSD)
