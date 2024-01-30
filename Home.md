@@ -3,12 +3,51 @@ Welcome to the Atividade-de-Linux---Compass wiki!
 # Atividade DevSecOps
 
 ***
-> Cada um dos 
+Segue abaixo os requisitos e suas subdivisões.
 
-## teste h2
+## Requisitos AWS
+
+### Chave Pública
+> Gerar um chave pública para acesso ao ambiente
 
 
 
 
 
-### teste h3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
